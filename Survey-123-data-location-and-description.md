@@ -1,1 +1,3 @@
-Welcome to the UCRC---Survey-123 wiki!
+The survey has been created using Survey 123 Connect. The survey is located at:
+
+https://arcg.is/1uPm5r0
