@@ -2,7 +2,7 @@ The survey has been created using Survey 123 Connect. The survey is located at:
 
 https://arcg.is/1uPm5r0
 
-Main hosted feature layer: Log in to the Utah_Geological_Survey AGOL account. There will be a folder called "Utah Core Research Center Field Maps Application" There are a main hosted feature layer and 2 view layers in that folder. There is also a group the data is shared with in the same account. The group is called "C - Shared Field Application" - this group is shared with Katie and Skadie at the UCRC so that they can update the survey.
+Main hosted feature layer: Log in to the Utah_Geological_Survey AGOL account. There will be a folder called "Utah Core Research Center Field Maps Application" In that folder, there is a main hosted feature layer and 2 view layers. There is also a group the data is shared with in the same AGOL account. The group is called "UCRC - Shared Field Application" - this group is shared with Katie and Skadie at the UCRC so that they can update the survey.
 
 https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/UCRC_Inventory_Survey/FeatureServer
 
