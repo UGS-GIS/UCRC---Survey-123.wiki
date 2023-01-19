@@ -14,4 +14,4 @@ https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/survey123_4849
 https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/Utah_Core_Research_Center_Survey_123_-_Field_View/FeatureServer
 
 
-*If you add a field or make a major change to the main hosted feature layer, you'll have to update the view and turn on the new field. 
+*If you add a field or make a major change to the main hosted feature layer, you'll have to update the view and turn on the new field. To do this, go to the Visualization tab of the view layer and Edit the fields. Check the box next to the new field and save. This will allow the field to be shown in the popup. 
